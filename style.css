@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #1db954 0%, #121212 35%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spotify-app {
+  width: 100%;
+  padding: 24px;
+}
+
+.player-card {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 28px;
+  background: #181818;
+  border-radius: 24px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+  text-align: center;
+}
+
+#artistImage {
+  width: 100%;
+  max-width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+
+#songTitle {
+  margin: 24px 0 6px;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+#artistName {
+  margin: 0 0 22px;
+  color: #b3b3b3;
+  font-size: 1.05rem;
+}
+
+audio {
+  width: 100%;
+  margin: 10px 0 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  background: #1db954;
+  color: #000;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+  background: #1ed760;
+  transform: scale(1.06);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+#statusMessage {
+  margin-top: 20px;
+  color: #1db954;
+  font-family: monospace;
+}
+
+/* ----------------------------------- */
+/* AUDIO BAR */
+/* ----------------------------------- */
+
+audio {
+width: 100%;
+margin: 18px 0;
+}
+
+/* Hide play button */
+/* Keep progress bar */
+
+audio::-webkit-media-controls-play-button {
+display: none;
+}
+
+audio::-webkit-media-controls-pause-button {
+display: none;
+}
+
+audio::-webkit-media-controls-mute-button {
+display: none;
+}
+
+audio::-webkit-media-controls-volume-slider {
+display: none;
+}
+
+audio::-webkit-media-controls-timeline {
+display: flex;
+}
+
+audio::-webkit-media-controls-current-time-display {
+color: white;
+}
+
+audio::-webkit-media-controls-time-remaining-display {
+color: white;
+}
+
+audio::-webkit-media-controls-panel {
+background: #1db954;
+border-radius: 999px;
+}

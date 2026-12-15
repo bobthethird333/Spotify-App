@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Spotify</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="spotify-app">
+    <section class="player-card">
+      <img id="artistImage" src="images/1.jpg" alt="Artist image" />
+
+      <h1 id="songTitle">Song 1</h1>
+      <p id="artistName">Artist 1</p>
+
+      <audio id="audioPlayer" controls>
+        <source id="audioSource" src="music/1.mp3" type="audio/mpeg" />
+      </audio>
+
+      <div class="controls">
+        <button id="previousButton">Previous</button>
+        <button id="playButton">Play</button>
+        <button id="nextButton">Next</button>
+      </div>
+
+      <p id="statusMessage">Ready to play.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
